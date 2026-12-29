@@ -1,0 +1,13 @@
+Cohort,Model,Permuted_Label_CV_ROC_AUC_Mean,Permuted_Label_CV_ROC_AUC_Std
+heart,LogisticRegression,0.5298,0.0637
+heart,SVM_RBF,0.594,0.0893
+heart,RandomForest,0.5208,0.0533
+heart,XGBoost,0.5286,0.0691
+diabetes,LogisticRegression,0.4879,0.0469
+diabetes,SVM_RBF,0.4838,0.0243
+diabetes,RandomForest,0.5675,0.0447
+diabetes,XGBoost,0.5985,0.0313
+breast_cancer,LogisticRegression,0.5314,0.0617
+breast_cancer,SVM_RBF,0.4931,0.0646
+breast_cancer,RandomForest,0.4994,0.0576
+breast_cancer,XGBoost,0.5062,0.0622

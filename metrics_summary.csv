@@ -1,0 +1,13 @@
+Cohort,Source,Model,CV_ROC_AUC_Mean,CV_ROC_AUC_Std,Test_Accuracy,Test_Precision,Test_Recall,Test_F1,Test_ROC_AUC,Test_PR_AUC,Brier_Score
+heart,"Heart Disease (UCI Cleveland, n=303)",LogisticRegression,0.8963,0.0141,0.8689,0.8125,0.9286,0.8667,0.9502,0.9227,0.0964
+heart,"Heart Disease (UCI Cleveland, n=303)",SVM_RBF,0.8797,0.0215,0.8361,0.75,0.9643,0.8438,0.9448,0.9253,0.1048
+heart,"Heart Disease (UCI Cleveland, n=303)",RandomForest,0.8761,0.0355,0.9016,0.8438,0.9643,0.9,0.9524,0.9237,0.0971
+heart,"Heart Disease (UCI Cleveland, n=303)",XGBoost,0.8599,0.0297,0.8852,0.8182,0.9643,0.8852,0.9383,0.893,0.0928
+diabetes,"Diabetes (Public CSV, n=768)",LogisticRegression,0.8444,0.0161,0.7338,0.6032,0.7037,0.6496,0.8126,0.6727,0.1814
+diabetes,"Diabetes (Public CSV, n=768)",SVM_RBF,0.8327,0.0344,0.7727,0.7021,0.6111,0.6535,0.8154,0.6832,0.1664
+diabetes,"Diabetes (Public CSV, n=768)",RandomForest,0.8214,0.0281,0.7532,0.6739,0.5741,0.62,0.8206,0.7064,0.1636
+diabetes,"Diabetes (Public CSV, n=768)",XGBoost,0.8037,0.0315,0.7532,0.66,0.6111,0.6346,0.8293,0.6983,0.1707
+breast_cancer,"Breast Cancer (sklearn, n=569)",LogisticRegression,0.9958,0.0049,0.9561,0.9855,0.9444,0.9645,0.9954,0.9971,0.026
+breast_cancer,"Breast Cancer (sklearn, n=569)",SVM_RBF,0.9964,0.0033,0.9649,0.9857,0.9583,0.9718,0.9944,0.9965,0.0264
+breast_cancer,"Breast Cancer (sklearn, n=569)",RandomForest,0.9916,0.0051,0.9561,0.9589,0.9722,0.9655,0.9922,0.9954,0.0331
+breast_cancer,"Breast Cancer (sklearn, n=569)",XGBoost,0.9935,0.0036,0.9561,0.9467,0.9861,0.966,0.995,0.9972,0.03
